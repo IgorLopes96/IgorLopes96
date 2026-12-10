@@ -8,9 +8,6 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 
 | Project | Question | Methods | Tools | 
 |---|---|---|---|
-|
-|
-|
 
 ## Independent Projects
 
