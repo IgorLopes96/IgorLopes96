@@ -8,6 +8,7 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 
 | Project | Question | Methods | Tools | 
 |---|---|---|---|
+| [**OPIM 5604: Statistics in Business - Final Project: Vehicle CO2 Emissions**](https://github.com/IgorLopes96/vehicle-co2-emissions-regression)
 
 ## Independent Projects
 
