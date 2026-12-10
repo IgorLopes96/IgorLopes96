@@ -4,7 +4,15 @@ MS in Business Analytics & Project Management student at the **University of Con
 
 I turn customer and operations data into decisions using statistics, SQL, machine learning and clear reporting.
 
-## Featured projects
+## Academic projects
+
+| Project | Question | Methods | Tools | 
+|---|---|---|---|
+|
+|
+|
+
+## Independent Projects
 
 | Project | Question | Methods | Tools |
 |---|---|---|---|
@@ -14,7 +22,7 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 | [**Project Portfolio Analysis**](https://github.com/IgorLopes96/project-portfolio-analysis) | Why are 27% of projects cancelled? | Portfolio and phase analysis, non-parametric tests | Python |
 
 ## Skills
-- **Analytics:** customer segmentation, churn modeling, hypothesis testing, KPI development, data cleaning
+- **Analytics:** customer segmentation, churn modeling, hypothesis testing, KPI development, data cleaning, Statistical Analysis
 - **Tools:** Python (pandas, scikit-learn, SciPy), SQL, R, Excel, Power BI, Looker Studio, GA4
 - **Project management:** Jira, Confluence, Agile, business requirements (BRD)
 
