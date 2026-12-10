@@ -4,15 +4,16 @@ MS in Business Analytics & Project Management student at the **University of Con
 
 I turn customer and operations data into decisions using statistics, SQL, machine learning and clear reporting.
 
-## Academic projects
+## Academic final projects - UCoon
 
 | Project | Question | Methods | Tools | 
 |---|---|---|---|
 | [**OPIM 5604: Statistics in Business - Final Project: Vehicle CO2 Emissions**](https://github.com/IgorLopes96/vehicle-co2-emissions-regression)
 
 
-## UCONN Business Cases 
+## Business Case Projects - UConn 
 
+| Project | Question | Methods | Tools |
 |---|---|---|---|
 | [**OPIM 5604: Olist Delivery Performance & Satisfaction**](https://github.com/IgorLopes96/olist-delivery-satisfaction) | Does the marketplace meet its delivery and satisfaction targets? | Confidence intervals, outlier analysis, 99K real orders | Python, R |
 
