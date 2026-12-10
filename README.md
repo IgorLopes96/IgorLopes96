@@ -10,12 +10,18 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 |---|---|---|---|
 | [**OPIM 5604: Statistics in Business - Final Project: Vehicle CO2 Emissions**](https://github.com/IgorLopes96/vehicle-co2-emissions-regression)
 
+
+## UCONN Business Cases 
+
+|---|---|---|---|
+| [**OPIM 5604: Olist Delivery Performance & Satisfaction**](https://github.com/IgorLopes96/olist-delivery-satisfaction) | Does the marketplace meet its delivery and satisfaction targets? | Confidence intervals, outlier analysis, 99K real orders | Python, R |
+
+
 ## Independent Projects
 
 | Project | Question | Methods | Tools |
 |---|---|---|---|
 | [**UK Online Retail: Customer Analytics & Churn**](https://github.com/IgorLopes96/uk-retail-customer-analytics) | Which customers will stop buying, and which segments drive revenue? | RFM segmentation, K-Means, leak-free churn model (AUC 0.73), hypothesis tests | Python, SQL, Power BI, Jira |
-| [**Olist Delivery Performance & Satisfaction**](https://github.com/IgorLopes96/olist-delivery-satisfaction) | Does the marketplace meet its delivery and satisfaction targets? | Confidence intervals, outlier analysis, 99K real orders | Python |
 | [**Digital Marketing: What Drives Conversion?**](https://github.com/IgorLopes96/digital-marketing-analytics) | Which campaigns and behaviours drive conversion? | Chi-square tests, effect sizes, imbalanced classification | Python, SQL |
 | [**Project Portfolio Analysis**](https://github.com/IgorLopes96/project-portfolio-analysis) | Why are 27% of projects cancelled? | Portfolio and phase analysis, non-parametric tests | Python |
 
