@@ -11,11 +11,6 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 | [**OPIM 5603: Statistics in Business - Final Project: Vehicle CO2 Emissions**](https://github.com/IgorLopes96/vehicle-co2-emissions-regression) | What vehicle characteristics are associated with rated CO₂ emissions? | Data preprocessing, EDA, statistical modeling. Multiple linear regression was the main method for predicting CO₂ emissions, supported by model diagnostics and performance evaluation using R² and RMSE. | R
 
 
-
-<img width="747" height="48" alt="image" src="https://github.com/user-attachments/assets/6cae56ba-b399-4278-bfd7-80c8793d94e1" />
-
-
-
 ## Business Case Projects - UConn 
 
 | Project | Question | Methods | Tools |
