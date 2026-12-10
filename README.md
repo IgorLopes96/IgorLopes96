@@ -18,7 +18,7 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 | [**OPIM 5603: Olist Delivery Performance & Satisfaction**](https://github.com/IgorLopes96/olist-delivery-satisfaction) | Does the marketplace meet its delivery and satisfaction targets? | Confidence intervals, outlier analysis, 99K real orders | Python, R |
 
 
-## Independent Projects
+## Independent Projects | January 2026 - July 2026 
 
 | Project | Question | Methods | Tools |
 |---|---|---|---|
