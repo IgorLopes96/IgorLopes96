@@ -2,7 +2,6 @@
 
 MS in Business Analytics & Project Management student at the **University of Connecticut** (Marketing Analytics concentration) · **CAPM®** · Trilingual (English, Portuguese, Spanish)
 
-I turn customer and operations data into decisions using statistics, SQL, machine learning and clear reporting.
 
 ## Academic Final projects - MSBAPM @ UConn
 
