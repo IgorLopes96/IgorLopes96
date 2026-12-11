@@ -12,7 +12,7 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 | [**OPIM 5270: Project Management - Final Project: Analytics Bridge**](https://github.com/IgorLopes96/analytics-bridge) | Can a self-paced site help career changer, curious or future graduate students prepare in analytics and project management before they enroll? | Project charter, WBS and budget, risk register (13 risks), Jira schedule (26 work items), scope management, 4-language site. | Jira, Excel, Word, Netlify, PowerPoint |
 
 
-## Business Case Projects - UConn 
+## Business Case Projects - MSBAPM @ UConn 
 
 | Project | Question | Methods | Tools |
 |---|---|---|---|
