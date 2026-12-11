@@ -9,7 +9,7 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 | Project | Question | Methods | Tools | 
 |---|---|---|---|
 | [**OPIM 5603: Statistics in Business - Final Project: Vehicle CO2 Emissions**](https://github.com/IgorLopes96/vehicle-co2-emissions-regression) | What vehicle characteristics are associated with rated CO₂ emissions? | Data preprocessing, EDA, statistical modeling. Multiple linear regression was the main method for predicting CO₂ emissions, supported by model diagnostics and performance evaluation using R² and RMSE. | R, Microsoft Teams | 
-| [**OPIM 5270: Project Management - Final Project: Analytics Bridge**] () | 
+| [**OPIM 5270: Project Management - Final Project: Analytics Bridge**] (https://github.com/IgorLopes96/analytics-bridge) | 
 Can a self-paced site help career changer, curious or future graduate students prepare in analytics and project management before they enroll? | Project charter, WBS and budget, risk register (13 risks), Jira schedule (26 work items), scope management, 4-language site. | Jira, Excel, Netlify, PowerPoint |
 | [**OPIM 5601: Technical Communication: Final Group Presentation on AI in Analytics and Project Management**] () | How is AI changing analytics and project management work? | Group presentation: I presented the AI in Project Management section. | Powerpoint, Word, Microsoft Teams 
 
