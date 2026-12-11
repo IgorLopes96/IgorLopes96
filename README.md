@@ -4,7 +4,7 @@ MS in Business Analytics & Project Management student at the **University of Con
 
 I turn customer and operations data into decisions using statistics, SQL, machine learning and clear reporting.
 
-## Academic Final projects - UConn
+## Academic Final projects - MSBAPM @ UConn
 
 | Project | Question | Methods | Tools | 
 |---|---|---|---|
@@ -19,7 +19,7 @@ I turn customer and operations data into decisions using statistics, SQL, machin
 | [**OPIM 5603: Olist Delivery Performance & Satisfaction**](https://github.com/IgorLopes96/olist-delivery-satisfaction) | Does the marketplace meet its delivery and satisfaction targets? | Confidence intervals, outlier analysis, 99K real orders | Python, R |
 
 
-## Independent Projects | January 2026 - July 2026 
+## Independent Projects |  
 
 | Project | Question | Methods | Tools |
 |---|---|---|---|
